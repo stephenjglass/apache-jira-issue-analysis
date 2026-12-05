@@ -7,6 +7,8 @@ There are two parts:
 1. **Issue type classification (Kafka).** Given the title and description of a Kafka issue, predict its type (Bug, Improvement, New Feature, Sub-task, Task, Test or Wish). I tried three models of increasing size: a neural net on TF-IDF features, a BiLSTM with GloVe embeddings, and a fine-tuned BERT.
 2. **Issue links and duplicates (ZooKeeper).** Pull every link between ZooKeeper issues, plot the link network, look at which issues get marked as duplicates of earlier ones, and then try to find the original issue for a duplicate automatically from the text.
 
+A short slide deck summarising the project and its results is in [Jira_NLP_internship_slides.pdf](Jira_NLP_internship_slides.pdf).
+
 ## Data
 
 Everything is pulled live with the `jira` Python library, no login needed. Kafka has about 19.5k issues. Because it is live, the counts are slightly different every time a notebook is run (19,446 to 19,516 Kafka issues across my runs).
